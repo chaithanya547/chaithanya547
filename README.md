@@ -45,7 +45,7 @@ Use icons for
 - GitHub
 - LeetCode
 - HackerRank
-
+- 
 Use centered layout.
 Use dark theme.
 Use emojis professionally.
